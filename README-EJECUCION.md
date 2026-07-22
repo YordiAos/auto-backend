@@ -73,7 +73,9 @@ UsuariosServeRest
 Para ejecutar todos los tests por el terminal con el siguiente comando:
 
 ```bash
-mvn clean test "-Dkarate.options=--tags @regresion -Dkarate.env=dev"
+mvn clean test "-Dkarate.options=--tags @regresion" "-Dkarate.env=dev"
+#  Comando correcto:
+mvn clean test "-Dkarate.options=--tags @unidad" "-Dkarate.env=dev"
 ```
 
 -Para ejecutar por cada feature seria con el testrunner de usuario
